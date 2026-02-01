@@ -1,14 +1,14 @@
 from setuptools import setup, find_packages
 
 setup(
-    name="test-helper",
+    name="AI-Test-Pilot",
     version="0.1.0",
-    description="A comprehensive testing assistant for Python projects",
+    description="AI-powered testing assistant for solving real testing pain points",
     long_description=open("README.md", "r", encoding="utf-8").read(),
     long_description_content_type="text/markdown",
-    author="Test Helper Contributors",
-    author_email="contributors@test-helper.com",
-    url="https://github.com/test-helper/test-helper",
+    author="XW123-ART",
+    author_email="",
+    url="https://github.com/XW123-ART/AI-Test-Pilot",
     license="MIT",
     packages=find_packages(where="src"),
     package_dir={"": "src"},
@@ -37,7 +37,7 @@ setup(
     },
     entry_points={
         "console_scripts": [
-            "test-helper=test_helper.cli:cli",
+            "ai-test-pilot=ai_test_pilot.cli:cli",
         ],
     },
     classifiers=[

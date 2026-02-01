@@ -1,6 +1,6 @@
-# Test Helper
+# AI Test Pilot
 
-A comprehensive testing assistant for Python projects, providing tools for test automation, data generation, and test reporting.
+AI-powered testing assistant for solving real testing pain points, providing tools for test automation, data generation, and test reporting.
 
 ## Features
 
@@ -19,15 +19,15 @@ pip install -e .
 ## Usage
 
 ```python
-from test_helper import TestHelper
+from ai_test_pilot import AITestPilot
 
-# Initialize the helper
-helper = TestHelper()
+# Initialize the pilot
+pilot = AITestPilot()
 
 # Use the various modules
-helper.locator_ai.find_element("button", "Submit")
-helper.data_gen.generate_user_data()
-helper.reporter.generate_report()
+pilot.locator_ai.find_element("button", "Submit")
+pilot.data_gen.generate_user_data()
+pilot.reporter.generate_report()
 ```
 
 ## Documentation
